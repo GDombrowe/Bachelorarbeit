@@ -1,3 +1,6 @@
 [submodule "Arduino Code"]
 	path = Arduino Code
 	url = https://github.com/GDombrowe/Arduino-Code.git
+[submodule "Latex Code"]
+	path = Latex Code
+	url = https://github.com/GDombrowe/Latex.git
