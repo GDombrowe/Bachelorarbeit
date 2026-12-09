@@ -4,3 +4,6 @@
 [submodule "Latex Code"]
 	path = Latex Code
 	url = https://github.com/GDombrowe/Latex.git
+[submodule "strategie-code"]
+	path = Strategie Code
+	url = https://github.com/GDombrowe/Erkennungsstrategie.git
